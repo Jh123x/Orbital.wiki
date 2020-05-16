@@ -49,8 +49,10 @@
 4. High Scoreboard
 
 ## Optional Features
-1. Powerups for the person to collect
+1. Power-ups for the person to collect
 2. Two player mode for the player and AI to collaborate
+3. Local 2 player multiplayer
 3. Add a database to keep track of the high scores
+
 
 
