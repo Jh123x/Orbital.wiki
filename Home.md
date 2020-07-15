@@ -1,58 +1,74 @@
 # Welcome to the Space Defenders Wiki!
 
 ## How to play:
+Generic shortcut keys
+- 'P' key to pause and resume the game during play
+- 'x' key to screenshot during the game
+
+Player 1 (The main key bindings for 1 player mode):
 - 'A' key to move left
 - 'D' key to move right
 - 'Spacebar' key to shoot
-- 'P' key to pause the game during play
-- 'O' key to unpause the game when the game is paused
+
+Player 2 (For the 2 player modes):
+- Left arrow key to move left
+- Right arrow key to move right
+- '0' key to shoot
 
 ## Goals
 - Shoot enemies and score as high as possible
 
 ## How to change settings:
-1. Player settings
-> - Ship: Decides which ship sprite to use
-> - bg: Decide which background to use
-> - difficulty: Adjust the difficulty (Max 5)
-
-2. Space Invaders Settings
-> - Sensitivity: Sensitivity of the keys (Affects ALL entities within the game)
-> - Maxfps: Set the maximum fps for the game
-> - Game_width: The width of the game in terms of pixels
-> - Game_height: The height of the game in terms of pixels
-> - debug: Set the debug mode of the game (Additional information displayed for debug)
-> - icon_img_path: Sets the path of to the icon for the window
-
-3. Player Sprites Settings
-> - p(i) Sprite options for the player where i is a number
-> > - To add a sprite, add the path of the sprites and set p(i) and select it in player settings
-
-4. Enemy Sprites Settings
-> - p(i) Sprite options for the mobs
->> - Each of the Sprites represents the number of lives that the player has
-
-5. Bullet Sprites
-> - p(i) Sprite option for the bullet
-
-6. Background (Under development)
-> - p(i) Sprite option for the background of the game
-
+Go to the settings menu of the screen and tune the settings there
 
 ## Complete Features
-1. Pause screen for the player to pause during the game
-
-## Incomplete Features
 1. AI for the game
 2. Better GUI
 3. Settings Menu
 4. High Scoreboard
+5. Power-ups for the person to collect
+6. Two player mode for the player and AI to collaborate
+7. Local 2 player multiplayer
+8. Add a database to keep track of the high scores
 
-## Optional Features
-1. Power-ups for the person to collect
-2. Two player mode for the player and AI to collaborate
-3. Local 2 player multiplayer
-3. Add a database to keep track of the high scores
+## Expert features
+Expert features are found in the settings.cfg file
+Feel free to tune the parameters to suit your game play
+
+### AI Modification
+Feel that the AI is not strong enough?
+You can train your own AI and put the weights into the game
+Output of AI:
+0: Shoot
+1: Move left
+2: Move right
+3: Do nothing
+4: Move left + shoot
+5: Move right + shoot
+
+How to load your AI into the game (Currently only supports PyTorch models)
+1. Put the .pth file into the models folder
+2. Go to settings.cfg and paste the relative path to the models folder
+3. Give the input shape of the neural network separated by commas
+
+### Sprites and sound Modifications
+For background:
+The background will be scaled respectively to the screen
+1. Drop the background into the images/backgrounds folder
+2. Go into the in-game settings to toggle to the background of your choice
+
+For Sprites:
+1. Drop the sprites in the appropriate folders
+2. The sprites will appear when the characters in-game reach a certain hp
+
+For Sound:
+1. Drop the sound in the sounds folder
+2. Go into settings.cfg and put the relative path of the sound file to replace the appropriate sounds you want to replace
+3. Go in-game to see your sound effect being played
+
+
+
+
 
 
 
