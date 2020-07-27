@@ -30,15 +30,18 @@ Go to the settings menu of the screen and tune the settings there
 6. Two player mode for the player and AI to collaborate
 7. Local 2 player multiplayer
 8. Add a database to keep track of the high scores
+9. Story mode with cutscenes for the player to play
 
 ## Expert features
 Expert features are found in the settings.cfg file
 Feel free to tune the parameters to suit your game play
+There are also AI related expert features in Gym invaders folder.
+Clone that folder for more information
 
 ### AI Modification
 Feel that the AI is not strong enough?
 You can train your own AI and put the weights into the game
-Output of AI:
+The output of AI:
 0: Shoot
 1: Move left
 2: Move right
@@ -46,10 +49,14 @@ Output of AI:
 4: Move left + shoot
 5: Move right + shoot
 
-How to load your AI into the game (Currently only supports PyTorch models)
-1. Put the .pth file into the models folder
-2. Go to settings.cfg and paste the relative path to the models folder
-3. Give the input shape of the neural network separated by commas
+How to train your AI
+1. Open training.py of your choice (Evo or DQN)
+2. Tune the parameters to your liking
+3. Run the file to train the AI
+
+How to load your AI into the game 
+1. Edit the eval.py file to load your model instead
+2. Run the eval.py
 
 ### Sprites and sound Modifications
 For background:
@@ -65,10 +72,3 @@ For Sound:
 1. Drop the sound in the sounds folder
 2. Go into settings.cfg and put the relative path of the sound file to replace the appropriate sounds you want to replace
 3. Go in-game to see your sound effect being played
-
-
-
-
-
-
-
